@@ -319,6 +319,10 @@ cols_to_save.append('FNC.REMDATES')
 df['FNC.TRAVEL'] = df['FAQ_TRAVEL']
 cols_to_save.append('FNC.TRAVEL')
 
+# CALCULATE TOTAL
+df['FNC.TOTAL'] = df[['FNC.BILLS', 'FNC.TAXES', 'FNC.SHOPPING', 'FNC.GAMES', 'FNC.STOVE', 'FNC.MEALPREP', 'FNC.EVENTS', 'FNC.PAYATTN', 'FNC.REMDATES', 'FNC.TRAVEL']].sum(axis=1)
+cols_to_save.append('FNC.TOTAL')
+
 # IRI_FTDIRIEC -> FTDIRIEC
 df['COG.FTDIRIEC'] = df['IRI_FTDIRIEC']
 cols_to_save.append('COG.FTDIRIEC')
